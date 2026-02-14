@@ -1,0 +1,44 @@
+dizi = ['emine', 'ferhat', 'huseyin', 'ahmet']
+def veli(sist):
+        try:
+
+            sayac = 0
+            while True:
+                y = (sist[sayac])
+                sayac += 1
+        except:
+            pass
+        return sayac
+a=veli(dizi)
+print(type(a))
+print(a)
+def tekil(deger):
+    if deger%2==0:
+        print('cift')
+    else:
+        print('tek')
+def rsi(deger):
+    if deger<20:
+        print('alım yap')
+    elif deger>88:
+        print('lot satısı yap')
+    else:
+        print('pozisyonunu koru')
+
+
+from main import *
+diziler=[
+    ['emine', 'ferhat', 'huseyin', 'ahmet'],
+    ['emine'],
+    ['emine','ferhat'],
+    ['emine','ferhat','huseyin']]
+for i in diziler:
+    say=veli(a)
+    print(say)
+    tekil(say)
+
+import random
+from main import rsi
+while True:
+    r=random.randint(1,100)
+    rsi(r)
